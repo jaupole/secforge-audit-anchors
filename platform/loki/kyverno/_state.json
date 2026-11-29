@@ -1,7 +1,7 @@
 {
-  "full_hash": "7288b0082d698902475a6d9e6b83d80115b33d0a2c97ebed8cc4638da154e45d",
-  "head_file": "platform/loki/kyverno/2026-11-25.json",
-  "last_date": "2026-11-25",
+  "full_hash": "e9ef31b5799624b2607dc056cc1640f4c64d2ed72fc2921745f3d0feed6704b5",
+  "head_file": "platform/loki/kyverno/2026-11-26.json",
+  "last_date": "2026-11-26",
   "namespace": "kyverno",
-  "updated_at": "2026-11-28T00:41:02Z"
+  "updated_at": "2026-11-29T00:41:01Z"
 }

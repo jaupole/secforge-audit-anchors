@@ -1,7 +1,7 @@
 {
-  "full_hash": "4202d2fa0329596d27e4f0952e22d4bc412ded71bf9119b3f0a8372d1aea3278",
-  "head_file": "platform/loki/cert-manager/2026-11-28.json",
-  "last_date": "2026-11-28",
+  "full_hash": "345ee881d7484583476bd9ce74a908ea841f424af05d7bf6d430d344f2a10d5f",
+  "head_file": "platform/loki/cert-manager/2026-11-29.json",
+  "last_date": "2026-11-29",
   "namespace": "cert-manager",
-  "updated_at": "2026-12-01T00:41:01Z"
+  "updated_at": "2026-12-02T00:41:03Z"
 }

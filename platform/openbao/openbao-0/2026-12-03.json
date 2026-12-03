@@ -1,0 +1,18 @@
+{
+  "anchored_at": "2026-12-03T23:23:03Z",
+  "date": "2026-12-03",
+  "full_hash": "bf4b1feff7a3df05c36d37c8771e3d713f87b862ebee0c5dd1d5b0885ba6366a",
+  "key_version": "1",
+  "line_count": 2695,
+  "node": "openbao-0",
+  "offset_from": 422908626,
+  "offset_to": 425674352,
+  "prev_file": "platform/openbao/openbao-0/2026-12-02.json",
+  "prev_full_hash": "35352bd8835edc254444703a7c3516951dad92b3e55e0d936f98aad1e7bc5cc8",
+  "pubkey": "BIMi2T/5x5IoGpLyQqx96+3wGz5AbjySTtm6QZu3o9w=",
+  "schema": "secforge.platform-audit-anchor/v1",
+  "segment_sha256": "9ae318bb8feb0de8711304c3582c46b321a03fdcd9afbe5ceaf30465478b645b",
+  "sign_alg": "ed25519",
+  "signature": "vault:v1:Uqkb5JmhB1dpvhuQ+z53qCibuOAYs2XMVoMEZTefCIhGQHMk+i4SmTdm+czUcArnbyA/DC/lpeKoRCtlKLo6DA==",
+  "source": "openbao-file-audit"
+}

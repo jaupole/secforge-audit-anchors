@@ -1,0 +1,23 @@
+{
+  "anchored_at": "2026-12-03T00:41:01Z",
+  "date": "2026-11-30",
+  "entry_count": 263223,
+  "full_hash": "1971a97de7274893daef780b6e62f88a8678c125adb59f8446dfcc5a609a13de",
+  "key_version": "1",
+  "manifest_sha256": "2c0c46a85edeed0bb8131b6ca4b6dfc9001ff096a123d15b13b88a7ad817cbf6",
+  "namespace": "spire",
+  "prev_file": "platform/loki/spire/2026-11-29.json",
+  "prev_full_hash": "99351825a8394c9753cb0dae38c0c4588079590f20f9d5dc43bf484ef3835d13",
+  "pubkey": "BIMi2T/5x5IoGpLyQqx96+3wGz5AbjySTtm6QZu3o9w=",
+  "schema": "secforge.loki-audit-anchor/v1",
+  "settle_seconds": 172800,
+  "sign_alg": "ed25519",
+  "signature": "vault:v1:qy/DRo1rhvUTWZO/2UTInjQFEI77Tq8qy05qhJuTvlb1rcV+bzC/Wx86gylzFsoY1T665blu4OOtbE6FZE67Bg==",
+  "source": "loki-query",
+  "total_bytes": 76389920,
+  "window_end": "2026-12-01T00:00:00Z",
+  "window_end_ns": 1796083200000000000,
+  "window_sha256": "8d2912fe4edea1491b0b7763f475d8f5fcaeeac1e29d28801e9fbc7e6a5e18f9",
+  "window_start": "2026-11-30T00:00:00Z",
+  "window_start_ns": 1795996800000000000
+}

@@ -1,7 +1,7 @@
 {
-  "full_hash": "fd8fc0174d5c06cb416824d02b125b29fe5b789867d5ab765c522072b7c343d0",
-  "head_file": "platform/loki/keycloak/2026-12-01.json",
-  "last_date": "2026-12-01",
+  "full_hash": "c34acade0416715e6dd90b593839a3170ae5aed942720b926c4d4743f3044ba2",
+  "head_file": "platform/loki/keycloak/2026-12-02.json",
+  "last_date": "2026-12-02",
   "namespace": "keycloak",
-  "updated_at": "2026-12-04T00:41:01Z"
+  "updated_at": "2026-12-05T00:41:01Z"
 }

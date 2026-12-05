@@ -1,7 +1,7 @@
 {
-  "full_hash": "eb9f1eb754241d9efcf1ec3c4ef3709cbaab5a0713518c7ae5e1a464e693f0c6",
-  "head_file": "platform/openbao/openbao-1/2026-12-04.json",
+  "full_hash": "f356fa4d4a95e3ff9daed67542c437968c1a2349c815db9f2fbc6612eba4b62c",
+  "head_file": "platform/openbao/openbao-1/2026-12-05.json",
   "node": "openbao-1",
-  "offset": 424964158,
-  "updated_at": "2026-12-04T23:23:06Z"
+  "offset": 427740110,
+  "updated_at": "2026-12-05T23:23:07Z"
 }

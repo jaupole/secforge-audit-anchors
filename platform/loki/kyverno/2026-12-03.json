@@ -1,0 +1,23 @@
+{
+  "anchored_at": "2026-12-06T00:41:01Z",
+  "date": "2026-12-03",
+  "entry_count": 5150,
+  "full_hash": "762edb0fe9319eb8473106e90fdb24b2636cd9ead0f16f38ff243b3c6caead57",
+  "key_version": "1",
+  "manifest_sha256": "06eef46afd240766ab82d016fbb0cf055043b7a69dc1c19e0533d7158ea41791",
+  "namespace": "kyverno",
+  "prev_file": "platform/loki/kyverno/2026-12-02.json",
+  "prev_full_hash": "18542070c90238ae7b8d2613b0f75df44b46b1453b9158d6de9894935eb9abb6",
+  "pubkey": "BIMi2T/5x5IoGpLyQqx96+3wGz5AbjySTtm6QZu3o9w=",
+  "schema": "secforge.loki-audit-anchor/v1",
+  "settle_seconds": 172800,
+  "sign_alg": "ed25519",
+  "signature": "vault:v1:yootWp2DryQITZ/hVCWrmrpGvRTCE7O/YdKNFRcL1QI+LR0ejoSFqjgepFSFOkw2SyfYTMWhHyRCLOdWaIEuDA==",
+  "source": "loki-query",
+  "total_bytes": 1904103,
+  "window_end": "2026-12-04T00:00:00Z",
+  "window_end_ns": 1796342400000000000,
+  "window_sha256": "8c0663e24144d9c10c741c8c810d192d946623633203061403d2a178da67aa6c",
+  "window_start": "2026-12-03T00:00:00Z",
+  "window_start_ns": 1796256000000000000
+}

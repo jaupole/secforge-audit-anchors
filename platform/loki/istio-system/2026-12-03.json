@@ -1,0 +1,23 @@
+{
+  "anchored_at": "2026-12-06T00:41:01Z",
+  "date": "2026-12-03",
+  "entry_count": 303317,
+  "full_hash": "897ead9d0c855d00ac5edc217b9414ed55682af43855cc2c347a4ad1392bbb20",
+  "key_version": "1",
+  "manifest_sha256": "17dce5f317816fe70f55d3e6c3f45bcf4f43c64f80b0a39302b8c37fec3ca1ef",
+  "namespace": "istio-system",
+  "prev_file": "platform/loki/istio-system/2026-12-02.json",
+  "prev_full_hash": "d86252dc89dbd11744b2aa81f7b83397da4d5566b7225666facb290ef010750b",
+  "pubkey": "BIMi2T/5x5IoGpLyQqx96+3wGz5AbjySTtm6QZu3o9w=",
+  "schema": "secforge.loki-audit-anchor/v1",
+  "settle_seconds": 172800,
+  "sign_alg": "ed25519",
+  "signature": "vault:v1:SfSjipqVWQfI1Cx5q6BZK95/RWtb6KCYnE68jSJg0vrOW+6dSAcFKqFIw47yQRQu4YFoGLAMzy0cCW+2Lxv5BA==",
+  "source": "loki-query",
+  "total_bytes": 86309867,
+  "window_end": "2026-12-04T00:00:00Z",
+  "window_end_ns": 1796342400000000000,
+  "window_sha256": "f3d31625f425ed1e37ef1db9e655b2e6c0a54afb2132e8e73045a1e85167fa26",
+  "window_start": "2026-12-03T00:00:00Z",
+  "window_start_ns": 1796256000000000000
+}

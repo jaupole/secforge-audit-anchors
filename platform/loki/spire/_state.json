@@ -1,7 +1,7 @@
 {
-  "full_hash": "f4ff2a92ea523973eaa3f9b036841c99f99e268022abce8b7202a3bdaa492c01",
-  "head_file": "platform/loki/spire/2026-12-02.json",
-  "last_date": "2026-12-02",
+  "full_hash": "22795e98e67e1926c80ec983561947bb329d398e2aab461e54f19bf72ba98954",
+  "head_file": "platform/loki/spire/2026-12-03.json",
+  "last_date": "2026-12-03",
   "namespace": "spire",
-  "updated_at": "2026-12-05T00:41:01Z"
+  "updated_at": "2026-12-06T00:41:01Z"
 }

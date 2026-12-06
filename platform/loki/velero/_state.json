@@ -1,7 +1,7 @@
 {
-  "full_hash": "c3ad1df8bce779654953cd57dea0e840225226e740bea58f63e7a963bd18939a",
-  "head_file": "platform/loki/velero/2026-12-02.json",
-  "last_date": "2026-12-02",
+  "full_hash": "8205611ef05b477b492498d318284d56998e40096bc50b44a0e4792695a6f6db",
+  "head_file": "platform/loki/velero/2026-12-03.json",
+  "last_date": "2026-12-03",
   "namespace": "velero",
-  "updated_at": "2026-12-05T00:41:01Z"
+  "updated_at": "2026-12-06T00:41:01Z"
 }

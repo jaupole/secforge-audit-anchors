@@ -1,7 +1,7 @@
 {
-  "full_hash": "ab8f82f1ea0c3a71b2b0459fa9d29ad2e645ce95412d4b71b86d7499e1cbce4c",
-  "head_file": "platform/loki/istio-system/2026-12-06.json",
-  "last_date": "2026-12-06",
+  "full_hash": "46cf0bce97c1e0fb5312d8421b28b9e5f4177047be061dc901e705c643c8c6ce",
+  "head_file": "platform/loki/istio-system/2026-12-07.json",
+  "last_date": "2026-12-07",
   "namespace": "istio-system",
-  "updated_at": "2026-12-09T00:41:01Z"
+  "updated_at": "2026-12-10T00:41:01Z"
 }

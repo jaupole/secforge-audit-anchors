@@ -1,0 +1,23 @@
+{
+  "anchored_at": "2026-12-10T00:41:01Z",
+  "date": "2026-12-07",
+  "entry_count": 1482,
+  "full_hash": "c8bc3cf132b47a95df905f4c88521d1e24121de99af58592f4df2ea2270297ac",
+  "key_version": "1",
+  "manifest_sha256": "1a518329b0c4b267a4b6a596a763a70a32feeb3ca1a266bf675574c36a76d786",
+  "namespace": "vault-secrets-operator",
+  "prev_file": "platform/loki/vault-secrets-operator/2026-12-06.json",
+  "prev_full_hash": "ca51cbe0f5e8d2d9573d5fe4adf5ae9a3e80e81904a5efbfe1d1ec8af704bb62",
+  "pubkey": "BIMi2T/5x5IoGpLyQqx96+3wGz5AbjySTtm6QZu3o9w=",
+  "schema": "secforge.loki-audit-anchor/v1",
+  "settle_seconds": 172800,
+  "sign_alg": "ed25519",
+  "signature": "vault:v1:+8GzjpCK3HC5ThVUmCckLFka7w55ewX7r3ARCwhnI0OPM4kovYJwnire/dEANp6Cuprp+C/drvMrL/8ARKqaAQ==",
+  "source": "loki-query",
+  "total_bytes": 402865,
+  "window_end": "2026-12-08T00:00:00Z",
+  "window_end_ns": 1796688000000000000,
+  "window_sha256": "d3b3f07683d81af7d05ab0930d7ea58637baa534dd1bcc251efa1cb459f7fc32",
+  "window_start": "2026-12-07T00:00:00Z",
+  "window_start_ns": 1796601600000000000
+}

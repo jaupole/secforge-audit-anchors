@@ -1,7 +1,7 @@
 {
-  "full_hash": "7d19b979818e5ba7fe89dda94b15a8a98f1a5f641ec8c671212131403519cb19",
-  "head_file": "platform/loki/istio-ingress/2026-12-06.json",
-  "last_date": "2026-12-06",
+  "full_hash": "60386d0e75f0f4f55752f722ea698a8361a04c1cbee246ff1c477565913ad1d9",
+  "head_file": "platform/loki/istio-ingress/2026-12-07.json",
+  "last_date": "2026-12-07",
   "namespace": "istio-ingress",
-  "updated_at": "2026-12-09T00:41:01Z"
+  "updated_at": "2026-12-10T00:41:01Z"
 }

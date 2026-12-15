@@ -1,7 +1,7 @@
 {
-  "full_hash": "db4008c13666c9a99a0f153010c8453068f86588a3e5d00e7521dacad8059ecb",
-  "head_file": "platform/loki/spicedb/2026-12-11.json",
-  "last_date": "2026-12-11",
+  "full_hash": "4d6fd2ab6e0b72d156b5340cdac39ab6da608e43ade4749c031f26c7f04fb85f",
+  "head_file": "platform/loki/spicedb/2026-12-12.json",
+  "last_date": "2026-12-12",
   "namespace": "spicedb",
-  "updated_at": "2026-12-14T00:41:01Z"
+  "updated_at": "2026-12-15T00:41:01Z"
 }

@@ -1,7 +1,7 @@
 {
-  "full_hash": "a0abf2a0eeffb1fe040fff07f72b841bb1ae5e5a638d1cdeda5592af6b3b6759",
-  "head_file": "platform/loki/vault-secrets-operator/2026-12-12.json",
-  "last_date": "2026-12-12",
+  "full_hash": "8c4a2a7d40a5b44e6f97a598a87aa0970cf959c9c90500fa3f35999527f78139",
+  "head_file": "platform/loki/vault-secrets-operator/2026-12-13.json",
+  "last_date": "2026-12-13",
   "namespace": "vault-secrets-operator",
-  "updated_at": "2026-12-15T00:41:01Z"
+  "updated_at": "2026-12-16T00:41:01Z"
 }

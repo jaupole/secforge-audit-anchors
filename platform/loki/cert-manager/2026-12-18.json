@@ -1,0 +1,23 @@
+{
+  "anchored_at": "2026-12-21T00:41:01Z",
+  "date": "2026-12-18",
+  "entry_count": 164,
+  "full_hash": "c8df9d0b93ff2366d5fd8c13321b8e292b74c933457be7dc0360c9fda6413742",
+  "key_version": "1",
+  "manifest_sha256": "2a08cba69105048878de6ef425241471eb80cba016b5b2cf1766f2ff78448c03",
+  "namespace": "cert-manager",
+  "prev_file": "platform/loki/cert-manager/2026-12-17.json",
+  "prev_full_hash": "2d11486cc00b802854c6d461034e53c7913fe66e775434e7c176c4be5c3243f8",
+  "pubkey": "BIMi2T/5x5IoGpLyQqx96+3wGz5AbjySTtm6QZu3o9w=",
+  "schema": "secforge.loki-audit-anchor/v1",
+  "settle_seconds": 172800,
+  "sign_alg": "ed25519",
+  "signature": "vault:v1:pgXlaMRijCixxxSaddZ4HERqpAD9FvdgwWid73IgzkTYTVTlJFRCnYl9yTB6BbOZLaYAc8YvGzPQ694VEa14BQ==",
+  "source": "loki-query",
+  "total_bytes": 48557,
+  "window_end": "2026-12-19T00:00:00Z",
+  "window_end_ns": 1797638400000000000,
+  "window_sha256": "09e7f4c72e1744948c167cb9cbeb1aebf2c3645d98f062def6ac14ae61eba094",
+  "window_start": "2026-12-18T00:00:00Z",
+  "window_start_ns": 1797552000000000000
+}

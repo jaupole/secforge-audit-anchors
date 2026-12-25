@@ -1,0 +1,23 @@
+{
+  "anchored_at": "2026-12-25T00:41:03Z",
+  "date": "2026-12-22",
+  "entry_count": 135762,
+  "full_hash": "ac9dd60dc9945fbdb8710c83ac0314cd84a0dd44f7f0eb2fe8e3721d1148a267",
+  "key_version": "1",
+  "manifest_sha256": "e6508e87e22e0f73386962ea6ee65cb51ea10f96ae89fb38f8c086fdb23f849f",
+  "namespace": "velero",
+  "prev_file": "platform/loki/velero/2026-12-21.json",
+  "prev_full_hash": "31da093520ab87c858d1107ce256f34c271951b81dad540638ba1f2b663307bd",
+  "pubkey": "BIMi2T/5x5IoGpLyQqx96+3wGz5AbjySTtm6QZu3o9w=",
+  "schema": "secforge.loki-audit-anchor/v1",
+  "settle_seconds": 172800,
+  "sign_alg": "ed25519",
+  "signature": "vault:v1:yqSQZg1ORX4w3OpqPur1BMahiucca5/jSGJQ/T52Aj3t2F2UrnklXRvq6pRijO0zZi7Sh4tR3cypfXWaOtZJDQ==",
+  "source": "loki-query",
+  "total_bytes": 35462391,
+  "window_end": "2026-12-23T00:00:00Z",
+  "window_end_ns": 1797984000000000000,
+  "window_sha256": "670e0052aab11c7e079c84d2bffa58bb1342bde9d5a39f827d54377cb1f656bc",
+  "window_start": "2026-12-22T00:00:00Z",
+  "window_start_ns": 1797897600000000000
+}

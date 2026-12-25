@@ -1,0 +1,17 @@
+{
+  "app": "control",
+  "date": "2026-12-25",
+  "schema_version": 1,
+  "fleet": {
+    "covers_through_id": "393",
+    "heads_not_before": "2024-02-23T00:53:07.746639Z",
+    "root_hash_hex": "9074f0f7200df12dfe51411c44bad01584e0f4348aa9c5d5466aae26d352f5e3"
+  },
+  "control_audit_log": {
+    "covers_through": "2026-12-25T00:35:00.349649Z",
+    "row_hash_hex": "c852f704bd24b15922cb29e5ccb398db863529e7728ff3081b1da51cf1fe01bf"
+  },
+  "signature_b64": "w3RaRFSMytNbmIALPy2vLtF1h175Bc4TAeCkshieE6odKuqNuCB2IOSFjE4ncqXrcICF4PZU4MQzAPTp2YSMDQ==",
+  "transit_key_version": 1,
+  "transit_pubkey_b64": "BIMi2T/5x5IoGpLyQqx96+3wGz5AbjySTtm6QZu3o9w="
+}

@@ -1,0 +1,23 @@
+{
+  "anchored_at": "2026-12-25T00:41:03Z",
+  "date": "2026-12-22",
+  "entry_count": 70571,
+  "full_hash": "3e30edf87f1766a4abbcc62bcd0f7585b1b10e8e710ae432ba5b6e53dfd2ee4e",
+  "key_version": "1",
+  "manifest_sha256": "69e576c55a330d7e3eb805d55b96af0e8bb4df85c783bac29350c42a05f89d8c",
+  "namespace": "wazuh",
+  "prev_file": "platform/loki/wazuh/2026-12-21.json",
+  "prev_full_hash": "b40b409e1ee040cc0ca0e06c92ef8f31c119a11930af07edbcdb6b91e4f6c395",
+  "pubkey": "BIMi2T/5x5IoGpLyQqx96+3wGz5AbjySTtm6QZu3o9w=",
+  "schema": "secforge.loki-audit-anchor/v1",
+  "settle_seconds": 172800,
+  "sign_alg": "ed25519",
+  "signature": "vault:v1:OW8g/Ty+g1vMw1eM289zinth3LQZmleDBPYKwF9g+samYwozg7PUXWLS0Pxf9nMFzdbFSacRkVvtzJjE1qKFCA==",
+  "source": "loki-query",
+  "total_bytes": 10682483,
+  "window_end": "2026-12-23T00:00:00Z",
+  "window_end_ns": 1797984000000000000,
+  "window_sha256": "ce32c815f0b513e8114f563713fd24c15bf9292edff01c58a47c07f0de0fe812",
+  "window_start": "2026-12-22T00:00:00Z",
+  "window_start_ns": 1797897600000000000
+}

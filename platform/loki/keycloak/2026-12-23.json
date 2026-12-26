@@ -1,0 +1,23 @@
+{
+  "anchored_at": "2026-12-26T00:41:01Z",
+  "date": "2026-12-23",
+  "entry_count": 3515,
+  "full_hash": "4afd173cbd0715c793a64dd625081f226034b5e7269be28111e2c766a2191b4e",
+  "key_version": "1",
+  "manifest_sha256": "bb754d17407283f77f92bb2bfe08fd4444db1f7e424e3e0fcfc158ed67fc1bde",
+  "namespace": "keycloak",
+  "prev_file": "platform/loki/keycloak/2026-12-22.json",
+  "prev_full_hash": "cf5e931a9164512226dfd6ad0b98c7beeb1478f37bffa95991005cc114f6885a",
+  "pubkey": "BIMi2T/5x5IoGpLyQqx96+3wGz5AbjySTtm6QZu3o9w=",
+  "schema": "secforge.loki-audit-anchor/v1",
+  "settle_seconds": 172800,
+  "sign_alg": "ed25519",
+  "signature": "vault:v1:X4Un87m2E2X9b5/91NryVo8AuSW+WVO+sq8zH1FxoY5mn99RXrFuvvyhVofWUmRmz8D+4T08SSGv5HvJKn1TDQ==",
+  "source": "loki-query",
+  "total_bytes": 2317118,
+  "window_end": "2026-12-24T00:00:00Z",
+  "window_end_ns": 1798070400000000000,
+  "window_sha256": "6bf73f1f71edd3238e26592b6e7f064db2d677d59a4dc700e645889d426b1185",
+  "window_start": "2026-12-23T00:00:00Z",
+  "window_start_ns": 1797984000000000000
+}

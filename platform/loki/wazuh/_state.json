@@ -1,7 +1,7 @@
 {
-  "full_hash": "ed7a8a92fef07de34dbbccabfd5c7b91725541279440e9513de30f640e26dd5e",
-  "head_file": "platform/loki/wazuh/2026-12-23.json",
-  "last_date": "2026-12-23",
+  "full_hash": "a1d9dc45df4830d6a3d6af74665a32e41ee934b5306744e1dc597104f293900a",
+  "head_file": "platform/loki/wazuh/2026-12-24.json",
+  "last_date": "2026-12-24",
   "namespace": "wazuh",
-  "updated_at": "2026-12-26T00:41:01Z"
+  "updated_at": "2026-12-27T00:41:02Z"
 }

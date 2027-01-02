@@ -1,0 +1,23 @@
+{
+  "anchored_at": "2027-01-02T00:41:01Z",
+  "date": "2026-12-30",
+  "entry_count": 3372,
+  "full_hash": "642b1a125fa22d908356f5bd22f5325fba7658813e64cc4e1b913ba29cd72cee",
+  "key_version": "1",
+  "manifest_sha256": "60ce011b5dcf27e20b14ffc49fcdc1013426567b18a116ea9738ff3d218f6745",
+  "namespace": "spicedb",
+  "prev_file": "platform/loki/spicedb/2026-12-29.json",
+  "prev_full_hash": "e5a17a62dea806a5c6726b50a55ae567786fa12ae536990e8efcd69ae3c89c04",
+  "pubkey": "BIMi2T/5x5IoGpLyQqx96+3wGz5AbjySTtm6QZu3o9w=",
+  "schema": "secforge.loki-audit-anchor/v1",
+  "settle_seconds": 172800,
+  "sign_alg": "ed25519",
+  "signature": "vault:v1:tTydCUY1dJHh/kYu8Gikv667+ZKordOij8kMW05LBU/fP8PtRj5nPmcp7+1ILvliAguaalUOVVxs8CjAk691Dw==",
+  "source": "loki-query",
+  "total_bytes": 998626,
+  "window_end": "2026-12-31T00:00:00Z",
+  "window_end_ns": 1798675200000000000,
+  "window_sha256": "2ef3071872eb93e288dde5055a02ea2fabffa129caeaf1c4cd9e736e10cc97e5",
+  "window_start": "2026-12-30T00:00:00Z",
+  "window_start_ns": 1798588800000000000
+}
